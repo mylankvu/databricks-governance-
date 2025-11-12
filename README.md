@@ -17,7 +17,7 @@ This project originated from a Databricks course lab and was extended with addit
 
 ## Artifacts (Quick Links)
 - Governance Notebook (HTML): Lab1_Governance.html, https://mylankvu.github.io/databricks-governance-/Lab1_Governance.html 
-- Deployment Notebook (HTML): Lab3_Deployment.html (add your raw path or site link).
+- Deployment Notebook (HTML): Lab3_Deployment.html, https://mylankvu.github.io/databricks-governance-/Lab3_Deployment.html.
 
 ## Repository Structure
 - notebooks/: Databricks notebooks as .ipynb or .py (source format).
