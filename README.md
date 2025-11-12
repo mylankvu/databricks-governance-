@@ -16,7 +16,7 @@ This project originated from a Databricks course lab and was extended with addit
 - Reproducibility: exportable HTML notebooks with captured outputs for no‑cluster review.
 
 ## Artifacts (Quick Links)
-- Governance Notebook (HTML): Lab1_Governance.html  .
+- Governance Notebook (HTML): Lab1_Governance.html, https://mylankvu.github.io/databricks-governance-/Lab1_Governance.html 
 - Deployment Notebook (HTML): Lab3_Deployment.html (add your raw path or site link).
 
 ## Repository Structure
