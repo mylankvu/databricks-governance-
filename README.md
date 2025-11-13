@@ -1,7 +1,6 @@
 # Governed AI Analytics on Databricks
 
-A portfolio case study showing how to design, secure, and deploy a governed analytics workflow using Databricks notebooks, Unity Catalog, and Jobs/Workflows. The work demonstrates least‑privilege access, masking, lineage, and a deployment path from exploratory notebooks to scheduled production runs.
-This project originated from a Databricks course lab and was extended with additional policies, negative tests, and documentation for hiring‑manager review. Extensions are clearly labeled below.
+This portfolio project demonstrates how to design and deploy a governed analytics workflow on Databricks so an AI agent and analysts can query customer data safely, accurately, and with least‑privilege access. It implements practical data governance, role‑based permissions, column masking, data quality checks, and lineage so insights are reproducible and auditable in real environments.
 
 ## At‑a‑glance
 - Problem: Enable analysts and AI assistants to answer business questions on governed data without exposing sensitive fields.
